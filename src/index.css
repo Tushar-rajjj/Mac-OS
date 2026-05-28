@@ -1,0 +1,10 @@
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('./assets/fonts/HOOKRIDE.ttf');
+}
+
+@import "tailwindcss";
+@theme {
+  /* This creates the 'font-custom' utility class */
+  --font-custom: "MyCustomFont", sans-serif;
+}

@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+/* @import 'tailwind-scrollbar-hide/v4'; */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #000;
+}
+
+body::-webkit-scrollbar,
+main::-webkit-scrollbar,
+.Active-wallpaper::-webkit-scrollbar {
+  display: none;
+}
+
+.active {
+  background: #00000034;
+}
+
+#map {
+  /* position: absolute;
+  top: 0;
+  bottom: 0; */
+  width: 100%;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+.notch::after{
+  content: "";
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  top: 0px;
+  right: -16px;
+  box-shadow: black -8px -8px;
+}
+
+.notch::before{
+  content: "";
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  top: 0px;
+  left: -16px;
+  transform: rotate(90deg);
+  box-shadow: black -8px -8px;
+}
+
+
+.month {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: <weight>; */
+  font-style: normal;
+}
+
+@layer components {
+  .month {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    /* font-style: normal; */
+    /* font-weight: 800; */
+  }
+}
+
+@font-face {
+  font-family: digital-clock;
+  src: url(../src/assets/fonts/DS-DIGIT.TTF) format("truetype");
+}
+
+.digital-clock {
+  font-family: digital-clock;
+}
+
+/* h3{
+  font-weight: extra-bold;
+} */
